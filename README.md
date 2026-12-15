@@ -14,6 +14,7 @@ A grab bag of shell scripts I use for local development on macOS.
 | `rds-ip.sh` | Lists, adds or removes MySQL (3306) inbound rules on the gccdb RDS security group. | [docs/rds-ip.md](docs/rds-ip.md) |
 | `render-bulk-deploy/render-bulk-deploy.sh` | Checkbox picker over Render services; redeploys each one you tick at its live commit with the build cache cleared. | [docs/render-bulk-deploy.md](docs/render-bulk-deploy.md) |
 | `render-maintenance.sh` | Turns maintenance mode on or off for a fixed list of Render services. | [docs/render-maintenance.md](docs/render-maintenance.md) |
+| `tailscale-cleanup.sh` | After a Homebrew upgrade, restarts Tailscale on the new version with SSH and deletes the old Cellar version. | [docs/tailscale-cleanup.md](docs/tailscale-cleanup.md) |
 | `webp.sh` | Recursively converts images to WebP and deletes the originals. | [docs/webp.md](docs/webp.md) |
 
 ## Requirements
