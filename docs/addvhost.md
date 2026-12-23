@@ -58,3 +58,5 @@ both by way of `extra/httpd-ssl.conf` — check for these lines if HTTPS does no
 LoadModule ssl_module lib/httpd/modules/mod_ssl.so
 Include /opt/homebrew/etc/httpd/extra/httpd-ssl.conf
 ```
+
+To remove a site again, see [`rmvhost.sh`](rmvhost.md).
